@@ -9,32 +9,29 @@
   <img src="https://komarev.com/ghpvc/?username=samadk01&style=for-the-badge&color=58a6ff"/>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF¢er=true&vCenter=true&width=650&lines=Senior+React+Native+Engineer+%7C+5%2B+Years;iOS+%26+Android+Production+Apps+%F0%9F%9A%80;TypeScript+%7C+Redux+Toolkit+%7C+SQLite+%7C+Firebase;CI%2FCD+%7C+GitHub+Actions+%7C+Fastlane;Offline-First+Architecture+%7C+Hermes+Tuning;Open+to+Relocation+%26+Remote+%F0%9F%8C%8D" />
-</p>
-
 ---
 
 ## 👨‍💻 About Me
 
 ```typescript
 const samadKhalid = {
-  title:                  "Senior React Native Engineer | iOS & Android Mobile Development",
-  overallExperience:      "5+ Years",
-  reactNativeExperience:  "4+ Years",
-  location:               "Pakistan 🇵🇰 → Open to Relocation (Pakistan / International) 🌍",
-  currentRole:            "Senior React Native Developer @ Verge Systems",
-  noticePeriod:           "4 Weeks",
-  email:                  "samadkhalid01@gmail.com",
-  phone:                  "+92 340 2801485",
-  portfolio:              "sk.wskcommerce.com",
+  title:                   "Senior React Native Engineer | Mobile Application Engineer",
+  "Overall Experience":    "5+ Years",
+  "React Native Experience":"4+ Years",
+  location:                "Pakistan 🇵🇰 → Open to Immediate Relocation 🌍",
+  currentRole:             "Senior React Native Developer @ Verge Systems, Pakistan",
+  noticePeriod:            "4 Weeks",
+  email:                   "samadkhalid01@gmail.com",
+  phone:                   "+92 340 2801485",
+  portfolio:               "sk.wskcommerce.com",
 
   highlights: [
-    "⚡ 25% faster cold startup & 30% smaller bundle size via Hermes & code splitting",
+    "⚡ 25% faster cold startup & 30% smaller bundle size",
+    "🔐 Biometric Auth (Face ID / Touch ID) + FCM Push Notifications",
     "📦 Offline-first architecture using SQLite & MMKV",
-    "🔔 FCM push notifications, deep linking & JWT authentication",
-    "🚀 Complete CI/CD: GitHub Actions + Fastlane + App Store & Google Play",
-    "👨‍🏫 Led a team of 3 React Native devs, code reviews & Agile delivery",
+    "🚀 Complete CI/CD: GitHub Actions + Fastlane + CodePush OTA",
+    "📱 Shipped apps to both App Store & Google Play",
+    "👨‍🏫 Led a team of 3 mobile engineers & ran code reviews",
     "🧩 Author of open-source npm packages (apikit, ultrastore, unilist)",
   ],
 };
@@ -48,22 +45,23 @@ const samadKhalid = {
 ![React Native](https://img.shields.io/badge/React_Native_CLI-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![React Navigation](https://img.shields.io/badge/React_Navigation-6B52AE?style=for-the-badge&logo=react&logoColor=white)
+![React Navigation](https://img.shields.io/badge/React_Navigation_6-6B52AE?style=for-the-badge&logo=react&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
-### ⚙️ State & Storage
+### ⚙️ State Management & Storage
 ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
 ![Context API](https://img.shields.io/badge/Context_API-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite_Offline-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![MMKV](https://img.shields.io/badge/MMKV-FF6F00?style=for-the-badge&logo=react&logoColor=white)
 
 ### 🔥 APIs & Backend
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase_Auth-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Firestore](https://img.shields.io/badge/Firestore-FF6F00?style=for-the-badge&logo=firebase&logoColor=white)
 ![FCM](https://img.shields.io/badge/FCM_Push-4285F4?style=for-the-badge&logo=firebase&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT_Auth-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite_Offline-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Google Maps](https://img.shields.io/badge/Google_Maps_SDK-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 
@@ -72,6 +70,7 @@ const samadKhalid = {
 ![Fastlane](https://img.shields.io/badge/Fastlane-00F200?style=for-the-badge&logo=fastlane&logoColor=black)
 ![App Store](https://img.shields.io/badge/App_Store_Connect-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)
 ![Google Play](https://img.shields.io/badge/Google_Play_Console-414141?style=for-the-badge&logo=googleplay&logoColor=white)
+![CodePush](https://img.shields.io/badge/CodePush_OTA-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
 ![TestFlight](https://img.shields.io/badge/TestFlight-0D96F6?style=for-the-badge&logo=apple&logoColor=white)
 
 ### 📊 Performance & QA
@@ -102,38 +101,41 @@ const samadKhalid = {
 ## 💼 Professional Experience
 
 ### 🏢 Verge Systems — Senior React Native Developer
-**Jan 2022 – Present · Pakistan (Full-time)**
+**Jan 2022 – Present · 4+ Years · Pakistan**
 
-> *Leading end-to-end architecture, performance optimization, and store delivery for cross-platform iOS & Android apps.*
+> *Leading end-to-end architecture and delivery of production apps on both iOS & Android platforms.*
 
-- 📱 Architected & shipped multiple production apps using **React Native + TypeScript** for iOS & Android
+- 📱 Architected & shipped multiple production apps using **React Native CLI + TypeScript** for iOS & Android
 - ⚡ Achieved **25% faster cold startup** and **30% smaller bundle size** via Hermes engine, code splitting & lazy loading
-- 📦 Built **offline-first architecture** using local SQLite for reliable low-connectivity performance
-- 🚀 Set up complete **CI/CD pipelines** (GitHub Actions + Fastlane) for automated builds, code signing & store deployments
-- 🛡️ Lowered production crash rates using **Firebase Crashlytics** & systematic error handling
-- 🔔 Implemented **FCM push notifications** & **deep linking** for re-engagement and navigation
-- 👨‍🏫 Led a team of **3 React Native developers**, running code reviews & Agile/Scrum sprints with Product & Design
+- 🔐 Implemented **biometric authentication** (Face ID / Touch ID), FCM push notifications & deep linking
+- 📦 Built **offline-first architecture** using local SQLite for seamless no-internet experience
+- 🚀 Set up complete **CI/CD pipeline** (GitHub Actions + Fastlane) for automated builds, signing & store deployments
+- 🛡️ Reduced crash rates using **Firebase Crashlytics**, error boundaries & systematic debugging
+- 👨‍🏫 Led a team of **3 React Native developers**, conducting **code reviews** & mentoring on best practices
+- 🔄 Collaborated in **Agile/Scrum** sprints with PMs and UI/UX designers
 
 ---
 
 ### 🚀 Founder & Product Engineer — Independent
-**2024 – Present · Pakistan (Remote)**
+**2024 – Present · Remote**
 
-- 🛠️ Built and deployed three products end to end: **WSK Commerce** (retail POS / e-commerce), **Skademy** (school management), and **ToolPact** (browser-based tools suite)
+- 🛠️ Built and shipped three SaaS products end to end: **WSK Commerce** (retail POS / e-commerce), **Skademy** (school management), and **ToolPact** (browser-based tools suite)
 
 ---
 
 ### 🏢 Amzufia & Dipixels — Frontend Developer
 **Apr 2021 – Dec 2021 · Remote / Hybrid**
 
-- 🖥️ Built **15+ responsive React.js web apps** from Figma designs; improved load times via image optimization, lazy loading & CDN caching
+- 🖥️ Built **15+ responsive web apps** with React.js, HTML5, CSS3 & Bootstrap from Figma designs
+- 🏆 Achieved **90+ Google PageSpeed scores** via image optimization, lazy loading & CDN integration
+- ✅ Delivered with **95% client satisfaction** consistently in Agile sprints
 
 ---
 
 ### 🏢 Dipixels — WordPress Developer
 **Jan 2021 – Mar 2021 · Karachi, Pakistan**
 
-- 🌐 Built **8+ custom WordPress websites** with custom PHP plugins & database optimization
+- 🌐 Built **8+ custom WordPress sites** with responsive design, PHP plugins & database optimization
 
 ---
 
@@ -192,9 +194,9 @@ const samadKhalid = {
 
 | Certificate | Issuer |
 |---|---|
+| React (Intermediate) | HackerRank |
 | React Native Fundamentals | Meta |
 | Firebase Mobile Development | Google |
-| React (Intermediate) | HackerRank |
 | JavaScript Algorithms & Data Structures | freeCodeCamp |
 | React Native Advanced Concepts | Udemy |
 
@@ -223,7 +225,7 @@ const samadKhalid = {
 ---
 
 <p align="center">
-  <i>💼 Open to Senior React Native / Mobile Engineer roles — Pakistan or International (Remote / Onsite / Contract)</i><br/>
+  <i>💼 Open to Senior React Native / Mobile Engineer roles — Pakistan or International</i><br/>
   <i>📩 samadkhalid01@gmail.com · +92 340 2801485 · Notice: 4 Weeks</i>
 </p>
 
