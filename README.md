@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1a1a2e&height=200&section=header&text=Samad%20Khalid&fontSize=60&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=Senior%20Full%20Stack%20%26%20Mobile%20Engineer%20%7C%20React%20Native%20%C2%B7%20Next.js%20%C2%B7%20Node.js&descAlignY=58&descColor=8b949e&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1a1a2e&height=200&section=header&text=Samad%20Khalid&fontSize=60&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=Senior%20Full%20Stack%20and%20Mobile%20Engineer%20%7C%20React%20Native%20%7C%20Next.js%20%7C%20Node.js&descAlignY=58&descColor=8b949e&descSize=18" />
 
 <p align="center">
   <a href="https://linkedin.com/in/abdul-samad71"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -45,7 +45,7 @@ const samadKhalid = {
 ![React Native](https://img.shields.io/badge/React_Native_CLI-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-![React Navigation](https://img.shields.io/badge/React_Navigation-6B52AE?style=for-the-badge&logo=react&logoColor=white)
+![React Navigation](https://img.shields.io/badge/React_Navigation_6-6B52AE?style=for-the-badge&logo=react&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
@@ -91,7 +91,8 @@ const samadKhalid = {
 
 ### 🤖 Applied AI & Client-Side Processing
 ![Web Workers](https://img.shields.io/badge/Web_Workers-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![WebAssembly](https://img.shields.io/badge/WebAssembly_/_ONNX-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
